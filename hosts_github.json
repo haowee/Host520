@@ -8,7 +8,7 @@
     "api.github.com"
   ],
   [
-    "185.199.111.153",
+    "185.199.110.153",
     "github.io"
   ],
   [
@@ -20,11 +20,11 @@
     "github.community"
   ],
   [
-    "185.199.111.153",
+    "185.199.110.153",
     "githubstatus.com"
   ],
   [
-    "185.199.111.215",
+    "185.199.110.215",
     "github.githubassets.com"
   ],
   [
@@ -92,7 +92,7 @@
     "codeload.github.com"
   ],
   [
-    "20.247.166.64",
+    "20.6.7.17",
     "gist.github.com"
   ],
   [
@@ -108,23 +108,23 @@
     "github.map.fastly.net"
   ],
   [
-    "16.15.160.60",
+    "16.15.215.138",
     "github-cloud.s3.amazonaws.com"
   ],
   [
-    "16.15.228.61",
+    "16.15.230.124",
     "github-com.s3.amazonaws.com"
   ],
   [
-    "16.15.229.37",
+    "16.15.252.137",
     "github-production-release-asset-2e65be.s3.amazonaws.com"
   ],
   [
-    "16.15.228.187",
+    "16.15.228.83",
     "github-production-repository-file-5c1aeb.s3.amazonaws.com"
   ],
   [
-    "16.15.244.129",
+    "16.15.212.14",
     "github-production-user-asset-6210df.s3.amazonaws.com"
   ],
   [
@@ -132,15 +132,15 @@
     "pipelines.actions.githubusercontent.com"
   ],
   [
-    "140.82.114.22",
+    "140.82.112.21",
     "central.github.com"
   ],
   [
-    "140.82.114.22",
+    "140.82.113.21",
     "collector.github.com"
   ],
   [
-    "140.82.114.26",
+    "140.82.112.25",
     "live.github.com"
   ],
   [
@@ -148,7 +148,7 @@
     "education.github.com"
   ],
   [
-    "150.171.110.70",
+    "150.171.110.66",
     "vscode.dev"
   ],
   [

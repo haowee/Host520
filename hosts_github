@@ -1,11 +1,11 @@
 # GitHub520 Host Start
 57.155.223.240                github.com
 20.205.243.168                api.github.com
-185.199.111.153               github.io
+185.199.110.153               github.io
 192.0.66.2                    github.blog
 140.82.113.18                 github.community
-185.199.111.153               githubstatus.com
-185.199.111.215               github.githubassets.com
+185.199.110.153               githubstatus.com
+185.199.110.215               github.githubassets.com
 185.199.111.133               raw.githubusercontent.com
 185.199.111.133               user-images.githubusercontent.com
 185.199.111.133               avatars.githubusercontent.com
@@ -22,24 +22,24 @@
 185.199.111.133               objects.githubusercontent.com
 185.199.111.133               cloud.githubusercontent.com
 20.247.166.65                 codeload.github.com
-20.247.166.64                 gist.github.com
+20.6.7.17                     gist.github.com
 185.199.111.133               gist.githubusercontent.com
 146.75.45.194                 github.global.ssl.fastly.net
 185.199.111.133               github.map.fastly.net
-16.15.160.60                  github-cloud.s3.amazonaws.com
-16.15.228.61                  github-com.s3.amazonaws.com
-16.15.229.37                  github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.228.187                 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.244.129                 github-production-user-asset-6210df.s3.amazonaws.com
+16.15.215.138                 github-cloud.s3.amazonaws.com
+16.15.230.124                 github-com.s3.amazonaws.com
+16.15.252.137                 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.228.83                  github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.212.14                  github-production-user-asset-6210df.s3.amazonaws.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-140.82.114.22                 central.github.com
-140.82.114.22                 collector.github.com
-140.82.114.26                 live.github.com
+140.82.112.21                 central.github.com
+140.82.113.21                 collector.github.com
+140.82.112.25                 live.github.com
 140.82.112.21                 education.github.com
-150.171.110.70                vscode.dev
+150.171.110.66                vscode.dev
 185.199.111.133               private-user-images.githubusercontent.com
 
 
-# Update time: 2026-11-25T03:12:01+08:00
+# Update time: 2026-11-26T02:16:26+08:00
 # Platform: github
 # GitHub520 Host End
