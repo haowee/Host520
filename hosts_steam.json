@@ -1,110 +1,106 @@
 [
   [
-    "23.222.198.94",
+    "184.30.238.91",
     "store.steampowered.com"
   ],
   [
-    "23.222.197.18",
+    "184.30.237.17",
     "steamcommunity.com"
   ],
   [
-    "23.48.203.176",
+    "23.212.6.106",
     "api.steampowered.com"
   ],
   [
-    "23.213.92.153",
+    "23.61.176.106",
     "help.steampowered.com"
   ],
   [
-    "23.213.69.74",
+    "23.56.229.74",
     "steampowered.com"
   ],
   [
-    "23.48.203.172",
+    "23.223.241.219",
     "login.steampowered.com"
   ],
   [
-    "146.75.31.52",
+    "199.232.215.52",
     "store.steamstatic.com"
-  ],
-  [
-    "108.160.165.53",
-    "clientconfig.steamcommunity.com"
   ],
   [
     "172.234.232.226",
     "support.steampowered.com"
   ],
   [
-    "146.75.31.52",
+    "199.232.215.52",
     "cdn.steamstatic.com"
   ],
   [
-    "23.15.3.93",
+    "23.54.76.20",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.223.247.217",
+    "23.64.112.189",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.223.247.210",
+    "23.64.112.138",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.15.3.76",
+    "23.64.112.167",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.223.247.210",
+    "23.64.112.138",
     "media.steampowered.com"
   ],
   [
-    "162.254.192.2",
+    "162.254.193.34",
     "cs.steampowered.com"
   ],
   [
-    "146.75.31.82",
+    "199.232.211.82",
     "client-download.steampowered.com"
   ],
   [
-    "23.199.55.25",
+    "23.33.22.139",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
-    "146.75.31.52",
+    "199.232.215.52",
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "23.222.197.18",
+    "184.26.227.13",
     "steam-chat.com"
   ],
   [
-    "23.48.8.218",
+    "184.30.237.17",
     "steam.tv"
   ],
   [
-    "23.15.3.76",
+    "23.223.17.168",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.223.247.198",
+    "23.64.112.186",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.62.230.162",
+    "23.32.45.23",
     "steammobile.akamaized.net"
   ],
   [
-    "2.23.136.4",
+    "23.56.229.74",
     "steamgames.com"
   ],
   [
-    "2.23.136.4",
+    "23.56.229.74",
     "s.team"
   ],
   [
-    "43.169.32.212",
+    "43.169.35.212",
     "steamchina.com"
   ]
 ]
