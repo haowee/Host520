@@ -1,31 +1,35 @@
 [
   [
-    "23.220.200.93",
+    "23.204.187.92",
     "store.steampowered.com"
   ],
   [
-    "23.60.175.16",
+    "104.244.43.248",
     "steamcommunity.com"
   ],
   [
-    "2.21.9.228",
+    "23.211.124.235",
     "api.steampowered.com"
   ],
   [
-    "2.17.95.215",
+    "23.64.108.153",
     "help.steampowered.com"
   ],
   [
-    "23.2.95.19",
+    "23.60.37.156",
     "steampowered.com"
   ],
   [
-    "2.21.9.232",
+    "23.211.124.241",
     "login.steampowered.com"
   ],
   [
     "199.232.211.52",
     "store.steamstatic.com"
+  ],
+  [
+    "108.160.166.57",
+    "clientconfig.steamcommunity.com"
   ],
   [
     "172.234.232.226",
@@ -36,27 +40,27 @@
     "cdn.steamstatic.com"
   ],
   [
-    "23.54.76.12",
+    "23.219.78.81",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.64.112.177",
+    "23.44.175.10",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.17",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.159",
+    "23.44.175.14",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.12",
     "media.steampowered.com"
   ],
   [
-    "162.254.194.4",
+    "205.196.6.174",
     "cs.steampowered.com"
   ],
   [
@@ -64,7 +68,7 @@
     "client-download.steampowered.com"
   ],
   [
-    "23.220.144.5",
+    "23.53.122.73",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
@@ -72,35 +76,35 @@
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "23.60.175.16",
+    "23.37.101.74",
     "steam-chat.com"
   ],
   [
-    "23.60.175.16",
+    "23.37.101.74",
     "steam.tv"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.14",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.64.112.186",
+    "23.46.228.74",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.1.254.213",
+    "23.53.122.142",
     "steammobile.akamaized.net"
   ],
   [
-    "23.2.95.19",
+    "23.56.229.74",
     "steamgames.com"
   ],
   [
-    "23.2.95.19",
+    "23.56.229.74",
     "s.team"
   ],
   [
-    "43.169.35.212",
+    "43.169.32.212",
     "steamchina.com"
   ]
 ]

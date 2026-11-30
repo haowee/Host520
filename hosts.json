@@ -1,6 +1,6 @@
 [
   [
-    "57.155.223.240",
+    "20.205.243.166",
     "github.com"
   ],
   [
@@ -16,7 +16,7 @@
     "github.blog"
   ],
   [
-    "140.82.112.17",
+    "140.82.114.18",
     "github.community"
   ],
   [
@@ -28,75 +28,75 @@
     "github.githubassets.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "raw.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "user-images.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars0.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars1.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars2.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars3.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars4.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "avatars5.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "camo.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "desktop.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "favicons.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "media.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "objects.githubusercontent.com"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "cloud.githubusercontent.com"
   ],
   [
-    "20.6.7.16",
+    "20.247.166.65",
     "codeload.github.com"
   ],
   [
-    "20.247.166.64",
+    "20.6.7.17",
     "gist.github.com"
   ],
   [
-    "185.199.110.133",
+    "185.199.108.133",
     "gist.githubusercontent.com"
   ],
   [
@@ -104,27 +104,27 @@
     "github.global.ssl.fastly.net"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "github.map.fastly.net"
   ],
   [
-    "16.15.237.3",
+    "16.15.165.117",
     "github-cloud.s3.amazonaws.com"
   ],
   [
-    "16.15.215.187",
+    "16.15.159.0",
     "github-com.s3.amazonaws.com"
   ],
   [
-    "52.217.172.74",
+    "16.15.245.1",
     "github-production-release-asset-2e65be.s3.amazonaws.com"
   ],
   [
-    "16.15.207.247",
+    "16.15.207.253",
     "github-production-repository-file-5c1aeb.s3.amazonaws.com"
   ],
   [
-    "16.15.255.78",
+    "16.15.236.127",
     "github-production-user-asset-6210df.s3.amazonaws.com"
   ],
   [
@@ -132,56 +132,60 @@
     "pipelines.actions.githubusercontent.com"
   ],
   [
-    "140.82.113.21",
+    "140.82.114.21",
     "central.github.com"
   ],
   [
-    "140.82.112.21",
+    "140.82.113.22",
     "collector.github.com"
   ],
   [
-    "140.82.114.26",
+    "140.82.112.25",
     "live.github.com"
   ],
   [
-    "140.82.112.21",
+    "140.82.114.22",
     "education.github.com"
   ],
   [
-    "150.171.110.103",
+    "150.171.110.105",
     "vscode.dev"
   ],
   [
-    "185.199.111.133",
+    "185.199.109.133",
     "private-user-images.githubusercontent.com"
   ],
   [
-    "23.220.200.93",
+    "23.204.187.92",
     "store.steampowered.com"
   ],
   [
-    "23.60.175.16",
+    "104.244.43.248",
     "steamcommunity.com"
   ],
   [
-    "2.21.9.228",
+    "23.211.124.235",
     "api.steampowered.com"
   ],
   [
-    "2.17.95.215",
+    "23.64.108.153",
     "help.steampowered.com"
   ],
   [
-    "23.2.95.19",
+    "23.60.37.156",
     "steampowered.com"
   ],
   [
-    "2.21.9.232",
+    "23.211.124.241",
     "login.steampowered.com"
   ],
   [
     "199.232.211.52",
     "store.steamstatic.com"
+  ],
+  [
+    "108.160.166.57",
+    "clientconfig.steamcommunity.com"
   ],
   [
     "172.234.232.226",
@@ -192,27 +196,27 @@
     "cdn.steamstatic.com"
   ],
   [
-    "23.54.76.12",
+    "23.219.78.81",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.64.112.177",
+    "23.44.175.10",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.17",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.159",
+    "23.44.175.14",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.12",
     "media.steampowered.com"
   ],
   [
-    "162.254.194.4",
+    "205.196.6.174",
     "cs.steampowered.com"
   ],
   [
@@ -220,7 +224,7 @@
     "client-download.steampowered.com"
   ],
   [
-    "23.220.144.5",
+    "23.53.122.73",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
@@ -228,35 +232,35 @@
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "23.60.175.16",
+    "23.37.101.74",
     "steam-chat.com"
   ],
   [
-    "23.60.175.16",
+    "23.37.101.74",
     "steam.tv"
   ],
   [
-    "23.64.112.167",
+    "23.44.175.14",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.64.112.186",
+    "23.46.228.74",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.1.254.213",
+    "23.53.122.142",
     "steammobile.akamaized.net"
   ],
   [
-    "23.2.95.19",
+    "23.56.229.74",
     "steamgames.com"
   ],
   [
-    "23.2.95.19",
+    "23.56.229.74",
     "s.team"
   ],
   [
-    "43.169.35.212",
+    "43.169.32.212",
     "steamchina.com"
   ]
 ]
