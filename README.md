@@ -47,88 +47,88 @@ Host520 让你更流畅地访问 Steam、GitHub 等平台，解决访问时图�
 ```bash
 # Host520 Host Start
 # GitHub520 Host Start
-20.205.243.166                github.com
+20.247.166.64                 github.com
 20.205.243.168                api.github.com
-185.199.109.153               github.io
-192.0.66.2                    github.blog
-140.82.114.18                 github.community
-185.199.109.153               githubstatus.com
-185.199.110.215               github.githubassets.com
-185.199.109.133               raw.githubusercontent.com
-185.199.109.133               user-images.githubusercontent.com
-185.199.109.133               avatars.githubusercontent.com
-185.199.109.133               avatars0.githubusercontent.com
-185.199.109.133               avatars1.githubusercontent.com
-185.199.109.133               avatars2.githubusercontent.com
-185.199.109.133               avatars3.githubusercontent.com
-185.199.109.133               avatars4.githubusercontent.com
-185.199.109.133               avatars5.githubusercontent.com
-185.199.109.133               camo.githubusercontent.com
-185.199.109.133               desktop.githubusercontent.com
-185.199.109.133               favicons.githubusercontent.com
-185.199.109.133               media.githubusercontent.com
-185.199.109.133               objects.githubusercontent.com
-185.199.109.133               cloud.githubusercontent.com
-20.247.166.65                 codeload.github.com
+185.199.110.153               github.io
+185.199.108.105               github.blog
+140.82.113.18                 github.community
+185.199.110.153               githubstatus.com
+185.199.111.215               github.githubassets.com
+185.199.110.133               raw.githubusercontent.com
+185.199.110.133               user-images.githubusercontent.com
+185.199.110.133               avatars.githubusercontent.com
+185.199.110.133               avatars0.githubusercontent.com
+185.199.110.133               avatars1.githubusercontent.com
+185.199.110.133               avatars2.githubusercontent.com
+185.199.110.133               avatars3.githubusercontent.com
+185.199.110.133               avatars4.githubusercontent.com
+185.199.110.133               avatars5.githubusercontent.com
+185.199.110.133               camo.githubusercontent.com
+185.199.110.133               desktop.githubusercontent.com
+185.199.110.133               favicons.githubusercontent.com
+185.199.110.133               media.githubusercontent.com
+185.199.110.133               objects.githubusercontent.com
+185.199.110.133               cloud.githubusercontent.com
+20.6.7.16                     codeload.github.com
 20.6.7.17                     gist.github.com
-185.199.108.133               gist.githubusercontent.com
-140.248.129.194               github.global.ssl.fastly.net
-185.199.109.133               github.map.fastly.net
-16.15.165.117                 github-cloud.s3.amazonaws.com
-16.15.159.0                   github-com.s3.amazonaws.com
-16.15.245.1                   github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.207.253                 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.236.127                 github-production-user-asset-6210df.s3.amazonaws.com
+185.199.109.133               gist.githubusercontent.com
+146.75.45.194                 github.global.ssl.fastly.net
+185.199.110.133               github.map.fastly.net
+16.15.253.233                 github-cloud.s3.amazonaws.com
+16.15.215.171                 github-com.s3.amazonaws.com
+16.15.183.16                  github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.229.155                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.228.48                  github-production-user-asset-6210df.s3.amazonaws.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-140.82.114.21                 central.github.com
-140.82.113.22                 collector.github.com
-140.82.112.25                 live.github.com
+140.82.113.22                 central.github.com
+140.82.112.22                 collector.github.com
+140.82.114.26                 live.github.com
 140.82.114.22                 education.github.com
-150.171.110.105               vscode.dev
-185.199.109.133               private-user-images.githubusercontent.com
+150.171.110.66                vscode.dev
+185.199.110.133               private-user-images.githubusercontent.com
 
 
-# Update time: 2026-12-01T04:37:48+08:00
+# Update time: 2026-12-02T13:11:51+08:00
 # Platform: github
 # GitHub520 Host End
 
 # Steam520 Host Start
-23.204.187.92                 store.steampowered.com
-104.244.43.248                steamcommunity.com
-23.211.124.235                api.steampowered.com
-23.64.108.153                 help.steampowered.com
-23.60.37.156                  steampowered.com
-23.211.124.241                login.steampowered.com
+23.45.138.131                 store.steampowered.com
+23.45.136.230                 steamcommunity.com
+23.212.62.211                 api.steampowered.com
+184.29.220.152                help.steampowered.com
+184.27.149.74                 steampowered.com
+23.212.62.210                 login.steampowered.com
 199.232.211.52                store.steamstatic.com
-108.160.166.57                clientconfig.steamcommunity.com  # Timeout
+173.252.88.67                 clientconfig.steamcommunity.com  # Timeout
 172.234.232.226               support.steampowered.com
 199.232.211.52                cdn.steamstatic.com
-23.219.78.81                  steamcdn-a.akamaihd.net
-23.44.175.10                  store.akamai.steamstatic.com
-23.44.175.17                  cdn.akamai.steamstatic.com
-23.44.175.14                  community.akamai.steamstatic.com
-23.44.175.12                  media.steampowered.com
+23.1.255.206                  steamcdn-a.akamaihd.net
+23.44.175.68                  store.akamai.steamstatic.com
+23.1.255.206                  cdn.akamai.steamstatic.com
+23.44.175.68                  community.akamai.steamstatic.com
+23.1.255.206                  media.steampowered.com
 205.196.6.174                 cs.steampowered.com
-199.232.211.82                client-download.steampowered.com
-23.53.122.73                  cdn.cloudflare.steamstatic.com
-199.232.211.52                cdn.fastly.steamstatic.com
-23.37.101.74                  steam-chat.com
-23.37.101.74                  steam.tv
-23.44.175.14                  steamcommunity-a.akamaihd.net
-23.46.228.74                  steamuserimages-a.akamaihd.net
-23.53.122.142                 steammobile.akamaized.net
-23.56.229.74                  steamgames.com
-23.56.229.74                  s.team
+199.232.215.82                client-download.steampowered.com
+23.219.78.73                  cdn.cloudflare.steamstatic.com
+199.232.215.52                cdn.fastly.steamstatic.com
+23.45.136.230                 steam-chat.com
+23.45.136.230                 steam.tv
+23.44.175.68                  steamcommunity-a.akamaihd.net
+23.44.175.78                  steamuserimages-a.akamaihd.net
+23.1.255.206                  steammobile.akamaized.net
+184.27.149.74                 steamgames.com
+184.27.149.74                 s.team
 43.169.32.212                 steamchina.com
 
 
-# Update time: 2026-12-01T04:37:48+08:00
+# Update time: 2026-12-02T13:11:51+08:00
 # Platform: steam
 # Steam520 Host End
 
 
 
-# Update time: 2026-12-01T04:37:48+08:00
+# Update time: 2026-12-02T13:11:51+08:00
 # Update url: https://raw.githubusercontent.com/haowee/Host520/main/hosts
 # Star me: https://github.com/haowee/Host520
 # Host520 Host End
