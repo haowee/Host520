@@ -1,6 +1,6 @@
 [
   [
-    "20.6.7.17",
+    "57.155.223.240",
     "github.com"
   ],
   [
@@ -12,11 +12,11 @@
     "github.io"
   ],
   [
-    "185.199.111.105",
+    "185.199.110.105",
     "github.blog"
   ],
   [
-    "140.82.112.17",
+    "140.82.114.17",
     "github.community"
   ],
   [
@@ -24,7 +24,7 @@
     "githubstatus.com"
   ],
   [
-    "185.199.109.215",
+    "185.199.111.215",
     "github.githubassets.com"
   ],
   [
@@ -88,19 +88,19 @@
     "cloud.githubusercontent.com"
   ],
   [
-    "57.155.223.241",
+    "20.247.166.65",
     "codeload.github.com"
   ],
   [
-    "57.155.223.240",
+    "20.205.243.166",
     "gist.github.com"
   ],
   [
-    "185.199.109.133",
+    "185.199.110.133",
     "gist.githubusercontent.com"
   ],
   [
-    "140.248.165.194",
+    "146.75.45.194",
     "github.global.ssl.fastly.net"
   ],
   [
@@ -108,23 +108,23 @@
     "github.map.fastly.net"
   ],
   [
-    "16.15.183.228",
+    "16.15.236.105",
     "github-cloud.s3.amazonaws.com"
   ],
   [
-    "16.15.253.171",
+    "52.217.81.48",
     "github-com.s3.amazonaws.com"
   ],
   [
-    "16.15.252.122",
+    "16.15.162.167",
     "github-production-release-asset-2e65be.s3.amazonaws.com"
   ],
   [
-    "16.15.236.30",
+    "54.231.132.226",
     "github-production-repository-file-5c1aeb.s3.amazonaws.com"
   ],
   [
-    "16.15.254.107",
+    "16.182.96.66",
     "github-production-user-asset-6210df.s3.amazonaws.com"
   ],
   [
@@ -132,15 +132,15 @@
     "pipelines.actions.githubusercontent.com"
   ],
   [
-    "140.82.113.21",
+    "140.82.112.21",
     "central.github.com"
   ],
   [
-    "140.82.113.22",
+    "140.82.112.22",
     "collector.github.com"
   ],
   [
-    "140.82.114.26",
+    "140.82.113.26",
     "live.github.com"
   ],
   [
@@ -148,7 +148,7 @@
     "education.github.com"
   ],
   [
-    "150.171.110.100",
+    "150.171.110.108",
     "vscode.dev"
   ],
   [
@@ -156,35 +156,35 @@
     "private-user-images.githubusercontent.com"
   ],
   [
-    "23.0.194.117",
+    "23.207.132.211",
     "store.steampowered.com"
   ],
   [
-    "23.0.192.245",
+    "23.204.197.55",
     "steamcommunity.com"
   ],
   [
-    "23.59.88.48",
+    "23.48.104.135",
     "api.steampowered.com"
   ],
   [
-    "184.24.204.139",
+    "23.213.92.153",
     "help.steampowered.com"
   ],
   [
-    "23.59.149.71",
+    "23.213.69.74",
     "steampowered.com"
   ],
   [
-    "23.59.88.48",
+    "23.44.131.206",
     "login.steampowered.com"
   ],
   [
-    "199.232.215.52",
+    "146.75.31.52",
     "store.steamstatic.com"
   ],
   [
-    "162.125.32.12",
+    "154.85.102.32",
     "clientconfig.steamcommunity.com"
   ],
   [
@@ -192,71 +192,71 @@
     "support.steampowered.com"
   ],
   [
-    "199.232.215.52",
+    "199.232.211.52",
     "cdn.steamstatic.com"
   ],
   [
-    "23.53.122.73",
+    "23.207.202.14",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.44.175.77",
+    "23.62.230.6",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.44.175.70",
+    "23.62.230.7",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.44.175.77",
+    "23.62.230.22",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.44.175.70",
+    "104.97.85.148",
     "media.steampowered.com"
   ],
   [
-    "205.196.6.174",
+    "162.254.192.20",
     "cs.steampowered.com"
   ],
   [
-    "199.232.211.82",
+    "146.75.31.82",
     "client-download.steampowered.com"
   ],
   [
-    "23.219.78.78",
+    "23.207.202.185",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
-    "199.232.215.52",
+    "146.75.31.52",
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "23.0.192.245",
+    "23.204.197.55",
     "steam-chat.com"
   ],
   [
-    "23.0.192.245",
+    "23.204.197.55",
     "steam.tv"
   ],
   [
-    "23.44.175.77",
+    "104.97.85.139",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.44.175.73",
+    "23.62.230.5",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.53.122.135",
+    "23.205.106.176",
     "steammobile.akamaized.net"
   ],
   [
-    "23.59.149.71",
+    "23.213.69.74",
     "steamgames.com"
   ],
   [
-    "23.59.149.71",
+    "23.213.69.74",
     "s.team"
   ],
   [
