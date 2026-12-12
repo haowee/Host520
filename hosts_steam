@@ -1,32 +1,32 @@
 # Steam520 Host Start
-184.28.150.128                store.steampowered.com
-184.28.120.232                steamcommunity.com
-184.30.150.6                  api.steampowered.com
-184.24.204.139                help.steampowered.com
+2.18.201.213                  store.steampowered.com
+2.18.200.226                  steamcommunity.com
+23.214.22.143                 api.steampowered.com
+23.49.139.199                 help.steampowered.com
 23.40.174.97                  steampowered.com
-184.30.150.19                 login.steampowered.com
+23.216.147.240                login.steampowered.com
 199.232.211.52                store.steamstatic.com
 172.234.232.226               support.steampowered.com
-199.232.215.52                cdn.steamstatic.com
-23.53.122.132                 steamcdn-a.akamaihd.net
-23.219.78.48                  store.akamai.steamstatic.com
+199.232.211.52                cdn.steamstatic.com
+23.53.122.76                  steamcdn-a.akamaihd.net
+23.219.78.45                  store.akamai.steamstatic.com
 23.219.78.48                  cdn.akamai.steamstatic.com
-23.219.78.43                  community.akamai.steamstatic.com
+23.219.78.38                  community.akamai.steamstatic.com
 23.219.78.48                  media.steampowered.com
 205.196.6.175                 cs.steampowered.com
 199.232.215.82                client-download.steampowered.com
-23.219.78.73                  cdn.cloudflare.steamstatic.com
-199.232.215.52                cdn.fastly.steamstatic.com
-184.28.148.220                steam-chat.com
-23.45.136.230                 steam.tv
+23.53.122.148                 cdn.cloudflare.steamstatic.com
+199.232.211.52                cdn.fastly.steamstatic.com
+2.18.200.226                  steam-chat.com
+2.18.200.226                  steam.tv
 23.219.78.43                  steamcommunity-a.akamaihd.net
 23.219.78.42                  steamuserimages-a.akamaihd.net
-23.219.78.48                  steammobile.akamaized.net
+23.53.122.132                 steammobile.akamaized.net
 23.40.174.97                  steamgames.com
 23.40.174.97                  s.team
-43.169.32.212                 steamchina.com
+43.169.35.212                 steamchina.com
 
 
-# Update time: 2026-12-12T08:57:31+08:00
+# Update time: 2026-12-13T07:29:48+08:00
 # Platform: steam
 # Steam520 Host End
