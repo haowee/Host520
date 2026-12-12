@@ -1,26 +1,26 @@
 [
   [
-    "184.30.28.119",
+    "184.28.150.128",
     "store.steampowered.com"
   ],
   [
-    "23.208.144.233",
+    "184.28.120.232",
     "steamcommunity.com"
   ],
   [
-    "23.196.229.112",
+    "184.30.150.6",
     "api.steampowered.com"
   ],
   [
-    "104.103.179.114",
+    "184.24.204.139",
     "help.steampowered.com"
   ],
   [
-    "104.75.111.82",
+    "23.40.174.97",
     "steampowered.com"
   ],
   [
-    "23.196.229.146",
+    "184.30.150.19",
     "login.steampowered.com"
   ],
   [
@@ -36,35 +36,35 @@
     "cdn.steamstatic.com"
   ],
   [
-    "23.219.78.199",
+    "23.53.122.132",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.219.78.45",
+    "23.219.78.48",
     "store.akamai.steamstatic.com"
   ],
   [
-    "104.96.163.91",
+    "23.219.78.48",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.219.78.38",
+    "23.219.78.43",
     "community.akamai.steamstatic.com"
   ],
   [
-    "104.96.163.91",
+    "23.219.78.48",
     "media.steampowered.com"
   ],
   [
-    "205.196.6.174",
+    "205.196.6.175",
     "cs.steampowered.com"
   ],
   [
-    "199.232.211.82",
+    "199.232.215.82",
     "client-download.steampowered.com"
   ],
   [
-    "23.53.122.138",
+    "23.219.78.73",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
@@ -72,35 +72,35 @@
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "2.18.200.226",
+    "184.28.148.220",
     "steam-chat.com"
   ],
   [
-    "23.37.16.240",
+    "23.45.136.230",
     "steam.tv"
   ],
   [
-    "104.96.163.89",
+    "23.219.78.43",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.219.78.47",
+    "23.219.78.42",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.53.122.135",
+    "23.219.78.48",
     "steammobile.akamaized.net"
   ],
   [
-    "23.63.255.176",
+    "23.40.174.97",
     "steamgames.com"
   ],
   [
-    "104.75.111.82",
+    "23.40.174.97",
     "s.team"
   ],
   [
-    "43.169.35.212",
+    "43.169.32.212",
     "steamchina.com"
   ]
 ]
