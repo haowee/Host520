@@ -1,62 +1,66 @@
 [
   [
-    "2.18.201.213",
+    "23.192.146.93",
     "store.steampowered.com"
   ],
   [
-    "2.18.200.226",
+    "23.61.3.16",
     "steamcommunity.com"
   ],
   [
-    "23.214.22.143",
+    "2.21.9.228",
     "api.steampowered.com"
   ],
   [
-    "23.49.139.199",
+    "2.17.95.215",
     "help.steampowered.com"
   ],
   [
-    "23.40.174.97",
+    "23.2.95.19",
     "steampowered.com"
   ],
   [
-    "23.216.147.240",
+    "2.21.9.242",
     "login.steampowered.com"
   ],
   [
-    "199.232.211.52",
+    "199.232.215.52",
     "store.steamstatic.com"
+  ],
+  [
+    "98.159.108.61",
+    "clientconfig.steamcommunity.com"
   ],
   [
     "172.234.232.226",
     "support.steampowered.com"
   ],
   [
-    "199.232.211.52",
+    "199.232.215.52",
     "cdn.steamstatic.com"
   ],
   [
-    "23.53.122.76",
+    "23.54.76.55",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.219.78.45",
+    "23.195.81.97",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.219.78.48",
+    "23.195.81.97",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.219.78.38",
+    "23.195.81.96",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.219.78.48",
+    "23.195.81.97",
     "media.steampowered.com"
   ],
   [
-    "205.196.6.175",
+    "162.254.193.34",
     "cs.steampowered.com"
   ],
   [
@@ -64,7 +68,7 @@
     "client-download.steampowered.com"
   ],
   [
-    "23.53.122.148",
+    "23.195.81.9",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
@@ -72,31 +76,31 @@
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "2.18.200.226",
+    "23.61.3.16",
     "steam-chat.com"
   ],
   [
-    "2.18.200.226",
+    "23.61.3.16",
     "steam.tv"
   ],
   [
-    "23.219.78.43",
+    "23.195.81.96",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.219.78.42",
+    "23.195.81.88",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.53.122.132",
+    "23.32.45.23",
     "steammobile.akamaized.net"
   ],
   [
-    "23.40.174.97",
+    "23.2.95.19",
     "steamgames.com"
   ],
   [
-    "23.40.174.97",
+    "23.2.95.19",
     "s.team"
   ],
   [
