@@ -1,32 +1,32 @@
 # Steam520 Host Start
-184.29.98.118                 store.steampowered.com
-184.29.91.16                  steamcommunity.com
-23.48.4.212                   api.steampowered.com
-2.17.95.215                   help.steampowered.com
-23.2.95.19                    steampowered.com
-23.48.4.202                   login.steampowered.com
-199.232.215.52                store.steamstatic.com
+23.32.109.208                 store.steampowered.com
+23.63.255.176                 steamcommunity.com
+23.210.216.237                api.steampowered.com
+2.19.157.166                  help.steampowered.com
+23.63.255.176                 steampowered.com
+23.62.226.164                 login.steampowered.com
+199.232.211.52                store.steamstatic.com
 172.234.232.226               support.steampowered.com
-199.232.215.52                cdn.steamstatic.com
-23.54.78.37                   steamcdn-a.akamaihd.net
-23.195.81.75                  store.akamai.steamstatic.com
-23.195.81.57                  cdn.akamai.steamstatic.com
-23.195.81.73                  community.akamai.steamstatic.com
-23.195.81.57                  media.steampowered.com
-162.254.193.34                cs.steampowered.com
+199.232.211.52                cdn.steamstatic.com
+23.213.175.37                 steamcdn-a.akamaihd.net
+23.67.33.72                   store.akamai.steamstatic.com
+23.44.229.226                 cdn.akamai.steamstatic.com
+23.67.33.91                   community.akamai.steamstatic.com
+23.44.229.226                 media.steampowered.com
+162.254.195.5                 cs.steampowered.com
 199.232.211.82                client-download.steampowered.com
-23.195.81.56                  cdn.cloudflare.steamstatic.com
+23.46.216.152                 cdn.cloudflare.steamstatic.com
 199.232.211.52                cdn.fastly.steamstatic.com
-184.29.91.16                  steam-chat.com
-184.29.91.16                  steam.tv
-23.195.81.73                  steamcommunity-a.akamaihd.net
-23.195.81.88                  steamuserimages-a.akamaihd.net
-23.1.254.213                  steammobile.akamaized.net
-23.2.95.19                    steamgames.com
-23.2.95.19                    s.team
+23.63.255.176                 steam-chat.com
+23.63.255.176                 steam.tv
+23.67.33.91                   steamcommunity-a.akamaihd.net
+23.44.229.224                 steamuserimages-a.akamaihd.net
+23.212.62.91                  steammobile.akamaized.net
+23.63.255.176                 steamgames.com
+184.85.230.119                s.team
 43.169.35.212                 steamchina.com
 
 
-# Update time: 2026-12-16T11:18:52+08:00
+# Update time: 2026-12-17T02:31:08+08:00
 # Platform: steam
 # Steam520 Host End
