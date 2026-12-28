@@ -1,18 +1,18 @@
 [
   [
-    "23.37.18.120",
+    "23.206.37.43",
     "store.steampowered.com"
   ],
   [
-    "23.37.16.240",
+    "23.37.101.74",
     "steamcommunity.com"
   ],
   [
-    "23.216.149.210",
+    "23.211.124.235",
     "api.steampowered.com"
   ],
   [
-    "23.48.179.56",
+    "23.5.15.124",
     "help.steampowered.com"
   ],
   [
@@ -20,7 +20,7 @@
     "steampowered.com"
   ],
   [
-    "23.216.149.206",
+    "23.211.124.240",
     "login.steampowered.com"
   ],
   [
@@ -28,35 +28,39 @@
     "store.steamstatic.com"
   ],
   [
+    "74.86.118.24",
+    "clientconfig.steamcommunity.com"
+  ],
+  [
     "172.234.232.226",
     "support.steampowered.com"
   ],
   [
-    "199.232.211.52",
+    "199.232.215.52",
     "cdn.steamstatic.com"
   ],
   [
-    "23.213.175.41",
+    "23.219.78.81",
     "steamcdn-a.akamaihd.net"
   ],
   [
-    "23.67.33.72",
+    "23.44.175.77",
     "store.akamai.steamstatic.com"
   ],
   [
-    "23.46.216.80",
+    "23.44.175.81",
     "cdn.akamai.steamstatic.com"
   ],
   [
-    "23.67.33.91",
+    "23.44.175.77",
     "community.akamai.steamstatic.com"
   ],
   [
-    "23.67.33.91",
+    "23.44.175.81",
     "media.steampowered.com"
   ],
   [
-    "162.254.195.4",
+    "205.196.6.175",
     "cs.steampowered.com"
   ],
   [
@@ -64,31 +68,31 @@
     "client-download.steampowered.com"
   ],
   [
-    "23.62.46.218",
+    "23.53.122.73",
     "cdn.cloudflare.steamstatic.com"
   ],
   [
-    "199.232.211.52",
+    "199.232.215.52",
     "cdn.fastly.steamstatic.com"
   ],
   [
-    "23.37.16.240",
+    "23.37.101.74",
     "steam-chat.com"
   ],
   [
-    "23.14.132.227",
+    "23.37.101.74",
     "steam.tv"
   ],
   [
-    "23.46.216.76",
+    "23.44.175.77",
     "steamcommunity-a.akamaihd.net"
   ],
   [
-    "23.44.229.222",
+    "23.46.228.68",
     "steamuserimages-a.akamaihd.net"
   ],
   [
-    "23.212.62.77",
+    "23.219.78.205",
     "steammobile.akamaized.net"
   ],
   [
@@ -96,11 +100,11 @@
     "steamgames.com"
   ],
   [
-    "23.40.174.97",
+    "184.85.230.119",
     "s.team"
   ],
   [
-    "43.169.35.212",
+    "43.169.32.212",
     "steamchina.com"
   ]
 ]
